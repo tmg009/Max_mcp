@@ -148,7 +148,7 @@ npm install -g @themaximoguys/maximo-mcp
 **From source:**
 
 ```bash
-git clone https://github.com/themaximoguys/maximo-mcp-server.git
+git clone https://github.com/themaximoguys/TMG_mcp.git
 cd maximo-mcp-server
 npm install
 npm run build

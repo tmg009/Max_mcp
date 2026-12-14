@@ -44,11 +44,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/themaximoguys/maximo-mcp.git"
+    "url": "git+https://github.com/themaximoguys/TMG_mcp.git"
   },
-  "homepage": "https://github.com/themaximoguys/maximo-mcp#readme",
+  "homepage": "https://github.com/themaximoguys/TMG_mcp#readme",
   "bugs": {
-    "url": "https://github.com/themaximoguys/maximo-mcp/issues"
+    "url": "https://github.com/themaximoguys/TMG_mcp/issues"
   },
   "author": "TheMaximoGuys <hello@themaximoguys.com>",
   "license": "MIT",
