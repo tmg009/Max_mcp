@@ -132,7 +132,7 @@ This MCP server enables AI assistants (like Claude) and developers to interact w
 
 ### Prerequisites
 
-- **Node.js** 18.0.0 or higher
+- **Node.js** 20.0.0 or higher
 - **npm** 9.0.0 or higher
 - **IBM Maximo MAS 9.x** instance with REST API enabled
 - **API key** or credentials with appropriate permissions
