@@ -67,7 +67,7 @@ Build a production-ready MCP server that provides comprehensive access to IBM Ma
 ### Technology Stack
 
 **Core:**
-- Node.js 18+
+- Node.js 20+
 - TypeScript 5+
 - MCP SDK (@modelcontextprotocol/sdk)
 - axios (HTTP client)

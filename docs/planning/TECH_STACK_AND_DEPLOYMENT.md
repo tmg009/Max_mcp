@@ -18,7 +18,7 @@
 ### Core Runtime & Language
 
 #### Node.js
-- **Version:** 18.x or higher (LTS recommended)
+- **Version:** 20.x or higher (LTS recommended)
 - **Purpose:** JavaScript runtime environment
 - **Why:** Excellent async I/O, large ecosystem, MCP SDK support
 - **Installation:**
@@ -261,9 +261,9 @@
 
 ### Prerequisites
 
-1. **Node.js 18+**
+1. **Node.js 20+**
    ```bash
-   node --version  # Should be 18.x or higher
+   node --version  # Should be 20.x or higher
    ```
 
 2. **npm or yarn**
@@ -364,7 +364,7 @@ npm run dev
   "author": "Your Organization",
   "license": "MIT",
   "engines": {
-    "node": ">=18.0.0",
+    "node": ">=20.0.0",
     "npm": ">=9.0.0"
   },
   "dependencies": {
@@ -520,7 +520,7 @@ npx maximo-mcp-server
 
 ```dockerfile
 # Build stage
-FROM node:18-alpine AS builder
+FROM node:20-alpine AS builder
 
 WORKDIR /app
 
@@ -538,7 +538,7 @@ COPY src ./src
 RUN npm run build
 
 # Production stage
-FROM node:18-alpine
+FROM node:20-alpine
 
 WORKDIR /app
 
@@ -804,7 +804,7 @@ Resources:
     Type: AWS::Serverless::Function
     Properties:
       Handler: dist/lambda.handler
-      Runtime: nodejs18.x
+      Runtime: nodejs20.x
       CodeUri: .
       MemorySize: 512
       Timeout: 30
@@ -1041,7 +1041,7 @@ Implement rate limiting to prevent abuse and protect the Maximo API.
 
 ## Quick Start Deployment Checklist
 
-- [ ] Install Node.js 18+
+- [ ] Install Node.js 20+
 - [ ] Clone repository
 - [ ] Install dependencies (`npm install`)
 - [ ] Configure environment variables

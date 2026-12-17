@@ -460,7 +460,7 @@ oslc.where=reportdate>="2024-01-01T00:00:00Z"
 ### Technology Stack
 
 **Core:**
-- Node.js 18+
+- Node.js 20+
 - TypeScript 5+
 - MCP SDK (@modelcontextprotocol/sdk)
 

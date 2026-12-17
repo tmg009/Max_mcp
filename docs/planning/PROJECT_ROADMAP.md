@@ -452,7 +452,7 @@ gantt
 ## Technical Stack
 
 ### Core Technologies
-- **Runtime:** Node.js 18+
+- **Runtime:** Node.js 20+
 - **Language:** TypeScript 5+
 - **MCP SDK:** @modelcontextprotocol/sdk
 - **HTTP Client:** axios
