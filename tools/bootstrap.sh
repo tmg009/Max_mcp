@@ -19,9 +19,6 @@ node --version
 step "Dependencies (npm ci)"
 npm ci --no-audit --no-fund
 
-step "Local .env"
-if [ -f .env ]; then echo "kept existing .env"; else cp .env.example .env; echo "created .env from .env.example; fill in your values"; fi
-
 step "Type check"
 npm run -s type-check
 
@@ -30,6 +27,10 @@ npx jest tests/unit src --silent
 
 step "Build"
 npm run -s build
+
+# Last, so unit tests never see it: some tests unset MAXIMO_HOST and dotenv would reload it.
+step "Local .env"
+if [ -f .env ]; then echo "kept existing .env"; else cp .env.example .env; echo "created .env from .env.example; fill in your values"; fi
 
 cat <<'MSG'
 
