@@ -3,17 +3,17 @@
 #
 #   tools/bootstrap.sh        npm ci, type-check, unit tests, build
 #
-# Needs Node 18+ and npm. Creates .env from .env.example only if .env is missing
+# Needs Node 20+ and npm. Creates .env from .env.example only if .env is missing
 # (never overwrites it); you still fill in your own Maximo URL and key.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
 step() { printf '\n== %s\n' "$1"; }
 
-step "Node 18+"
-command -v node > /dev/null || { echo "node not found; install Node 18+" >&2; exit 1; }
-node -e 'process.exit(+process.versions.node.split(".")[0] >= 18 ? 0 : 1)' \
-  || { echo "Node 18+ required, found $(node --version)" >&2; exit 1; }
+step "Node 20+"
+command -v node > /dev/null || { echo "node not found; install Node 20+" >&2; exit 1; }
+node -e 'process.exit(+process.versions.node.split(".")[0] >= 20 ? 0 : 1)' \
+  || { echo "Node 20+ required, found $(node --version)" >&2; exit 1; }
 node --version
 
 step "Dependencies (npm ci)"
@@ -28,7 +28,7 @@ npx jest tests/unit src --silent
 step "Build"
 npm run -s build
 
-# Last, so unit tests never see it: some tests unset MAXIMO_HOST and dotenv would reload it.
+# Last, after tests and build: it only helps you run the server.
 step "Local .env"
 if [ -f .env ]; then echo "kept existing .env"; else cp .env.example .env; echo "created .env from .env.example; fill in your values"; fi
 

@@ -64,7 +64,7 @@ Have an idea for a new tool or improvement?
 
 ### Prerequisites
 
-- **Node.js** >= 18
+- **Node.js** >= 20
 - **TypeScript** 5.2+
 - **npm** (comes with Node.js)
 - Access to an IBM Maximo Application Suite 9.x instance (for integration testing)
@@ -72,7 +72,7 @@ Have an idea for a new tool or improvement?
 ### Quick bootstrap
 
 ```bash
-tools/bootstrap.sh   # Node 18+ check, npm ci, .env from .env.example (if missing), type-check, unit tests, build
+tools/bootstrap.sh   # Node 20+ check, npm ci, .env from .env.example (if missing), type-check, unit tests, build
 ```
 
 Integration tests need a live tenant and are not run by the bootstrap. The manual steps follow.

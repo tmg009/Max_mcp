@@ -13,7 +13,7 @@ Before you can install dependencies and run the project, you need to have Node.j
 3. Run the installer and follow the installation wizard
 4. Verify installation:
    ```bash
-   node --version  # Should show v18.x.x or higher
+   node --version  # Should show v20.x.x or higher
    npm --version   # Should show v9.x.x or higher
    ```
 
@@ -24,7 +24,7 @@ Before you can install dependencies and run the project, you need to have Node.j
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 
 # Install Node.js (includes npm)
-brew install node@18
+brew install node@20
 
 # Verify installation
 node --version

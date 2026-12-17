@@ -7,7 +7,7 @@
 #### The most comprehensive Model Context Protocol server for IBM Maximo Application Suite
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Node.js Version](https://img.shields.io/badge/node-%3E%3D18.0.0-brightgreen)](https://nodejs.org/)
+[![Node.js Version](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen)](https://nodejs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.2+-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![MCP SDK](https://img.shields.io/badge/MCP_SDK-0.5+-blueviolet)](https://modelcontextprotocol.io/)
 [![Build Status](https://img.shields.io/badge/build-passing-brightgreen)]()
