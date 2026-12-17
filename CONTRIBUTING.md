@@ -69,6 +69,14 @@ Have an idea for a new tool or improvement?
 - **npm** (comes with Node.js)
 - Access to an IBM Maximo Application Suite 9.x instance (for integration testing)
 
+### Quick bootstrap
+
+```bash
+tools/bootstrap.sh   # Node 18+ check, npm ci, .env from .env.example (if missing), type-check, unit tests, build
+```
+
+Integration tests need a live tenant and are not run by the bootstrap. The manual steps follow.
+
 ### Getting Started
 
 1. **Fork and clone the repository:**
