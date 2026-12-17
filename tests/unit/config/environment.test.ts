@@ -4,6 +4,11 @@
 
 import { EnvironmentConfig } from '../../../src/config/environment';
 
+// EnvironmentConfig.load() calls dotenv.config(). Without this mock a developer's
+// real .env refills variables the tests delete (e.g. MAXIMO_HOST), so the
+// "missing config" cases pass or fail depending on the local machine.
+jest.mock('dotenv', () => ({ config: jest.fn() }));
+
 describe('EnvironmentConfig', () => {
   let originalEnv: NodeJS.ProcessEnv;
 
