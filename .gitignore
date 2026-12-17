@@ -38,3 +38,17 @@ Plans/
 # Temporary files
 *.tmp
 *.bak
+
+# Secrets — never commit (keys, certificates, credentials, env files)
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+credentials*.json
+client_secret*.json
+service-account*.json
+.secrets/
+*.secret
